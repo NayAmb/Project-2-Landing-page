@@ -1,0 +1,155 @@
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans&display=swap');
+
+
+/* Reset */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f5c778;
+  color: #333;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Header */
+#header {
+  background-color: #d9513f;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 0;
+}
+
+.nav-item {
+  display: inline;
+  margin: 0 10px;
+}
+
+.nav-item a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover */
+.nav-item a:hover {
+  color: #f5c778;
+}
+
+
+/* Hero section */
+#hero {
+  text-align: center;
+  padding: 40px;
+}
+
+.hero-image {
+  width: 80%;
+  max-width: 500px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover for image */
+.hero-image:hover {
+  transform: scale(1.05);
+}
+
+.main-heading {
+  font-family: 'Playfair Display', serif;
+  margin-top: 20px;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #555;
+}
+
+
+/* Sections */
+section {
+  padding: 40px;
+  margin: 20px;
+  background-color: white;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Shadow hover  */
+section:hover {
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 20px;
+}
+
+
+/* Lists */
+ul, ol {
+  line-height: 1.8;
+}
+
+.feature-item,
+.ingredient-item,
+.instruction-step {
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+/* Item list hover */
+.feature-item:hover,
+.ingredient-item:hover,
+.instruction-step:hover {
+  color: #d9513f;
+}
+
+
+/* CTA */
+#cta {
+  text-align: center;
+  background-color: #d9683f;
+  color: white;
+}
+
+.cta-button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #858f43;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Button hover */
+.cta-button:hover {
+  background-color: #556b2f;
+  transform: scale(1.1);
+}
+
+
+/* Footer */
+#footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
